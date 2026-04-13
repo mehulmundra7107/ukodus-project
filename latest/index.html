@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>UKODUS</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Link to separate CSS file -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- START SCREEN -->
+  <main id="start-screen" class="screen active-screen">
+    <div class="glass-card start-card">
+      <div class="logo-area">
+        <h1 class="brand">UKODUS</h1>
+        <div class="brand-sub">The Classic Puzzle</div>
+      </div>
+      
+      <p class="lead">Select Difficulty</p>
+      
+      <div class="difficulty-buttons">
+        <button id="easy-start" class="btn-diff easy">Easy</button>
+        <button id="medium-start" class="btn-diff medium">Medium</button>
+        <button id="hard-start" class="btn-diff hard">Hard</button>
+      </div>
+
+      <div class="footer-note">
+        By Mithil, Mehul and Amish
+      </div>
+    </div>
+  </main>
+
+  <!-- GAME SCREEN -->
+  <section id="game-screen" class="screen hidden">
+    <div class="game-container">
+      
+      <header class="game-header">
+        <div class="header-left">
+          <h2 class="mini-brand">UKODUS</h2>
+          <span class="difficulty-badge" id="game-mode-badge">Easy</span>
+        </div>
+        <button id="backBtn" class="btn-icon" aria-label="Back to Menu">
+          &larr; Menu
+        </button>
+      </header>
+
+      <div class="board-wrapper">
+        <div id="board" class="sudoku-grid"></div>
+      </div>
+
+      <div class="controls-area">
+        <div class="primary-actions">
+           <button id="hintBtn" class="btn-action hint-btn">💡 Hint</button>
+           <button id="resetBtn" class="btn-action reset-btn">↺ Reset</button>
+        </div>
+        
+        <div class="secondary-actions">
+          <button id="giveUpBtn" class="btn-action give-up-btn">Show Solution</button>
+          <button id="solveBtn" class="btn-action solve-btn">Check Solution</button>
+        </div>
+      </div>
+      
+    </div>
+  </section>
+
+  <!-- END SCREEN -->
+  <div id="end-screen" class="overlay hidden">
+    <div class="end-card">
+      <div class="trophy">🏆</div>
+      <h2>Puzzle Solved!</h2>
+      <p>Great job! You completed the sudoku.</p>
+      <button id="playAgainBtn" class="btn-action solve-btn">Play Again</button>
+    </div>
+  </div>
+
+  <!-- POPUP -->
+  <div id="popup" class="popup hidden">
+    <div class="popup-content">
+      <p id="popup-message"></p>
+      <button id="close-popup" class="btn-small">OK</button>
+    </div>
+  </div>
+
+  <!-- Link to separate JS file -->
+  <script src="main.js"></script>
+</body>
+</html>
